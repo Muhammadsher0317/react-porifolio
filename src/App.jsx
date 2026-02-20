@@ -5,7 +5,8 @@ function App() {
 
   return (
     <>
-     <nav>
+    <header>
+        <nav>
       <div className="container">
         <div className="navtop">
           <div className="icons">
@@ -52,7 +53,9 @@ function App() {
         </div>
       </div>
      </div>
-        <section className='specilist'>
+    </header>
+     <main>
+         <section className='specilist'>
           <div className="container">
             <div className="specialisttop">
               <h1>SPECIALITY</h1>
@@ -223,13 +226,129 @@ function App() {
           </div>
         </div>
        </section>
-       {/* <section className="portifolo">
+       <section className="portifolo">
         <div className="container">
-          <h1>PORTFOLIOS</h1>
+          <h1 className='portofoli'>PORTFOLIOS</h1>
           <h3>My <span>completed projects</span></h3>
           <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+          <div className="portoloiocardsimg">
+            <div className="portfolioimgs">
+              <img src="/imgs/realprojec5.svg" alt="" />
+              <img src="/imgs/realproject2.svg" alt="" />
+              <img src="/imgs/nextimglate.svg" alt="" />
+              <img src="/imgs/realproject3.svg" alt="" />
+              <img src="/imgs/realproject4.svg" alt="" />
+              <img src="/imgs/realprojectfigma.svg" alt="" />
+            </div>
+          </div>
         </div>
-       </section> */}
+       </section>
+       <section className='recomondatiom'>
+        <div className="container">
+          <div className="recomandationleft">
+            <img src="/imgs/girlsimg.svg" alt="" />
+          </div>
+          <div className="recomondationleft">
+            <h3>“Service is good and I recommend”</h3>
+            <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+             <p>Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+             <p>Exercitation veniam consequat sunt nostrud amet.Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+             <img src="/imgs/signforrecomondation.svg" alt="" />
+          </div>
+        </div>
+       </section>
+       <section className='team'>
+        <div className="container">
+          <h3>TEAMS</h3>
+          <h2>My <span> team members</span></h2>
+          <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+          <div className="teamscards">
+            <div className="teambox">
+              <img src="/imgs/teamone.svg" alt="" />
+              <h2>UI & UX Design</h2>
+              <h3>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</h3>
+            </div>
+             <div className="teambox">
+              <img src="/imgs/teamstwo.svg" alt="" />
+              <h2>UI & UX Design</h2>
+              <h3>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</h3>
+            </div>
+
+            <div className="teambox">
+              <img src="/imgs/teamtrie.svg" alt="" />
+              <h2>UI & UX Design</h2>
+              <h3>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</h3>
+            </div>
+
+            <div className="teambox">
+              <img src="/imgs/teamfour.svg" alt="" />
+              <h2>UI & UX Design</h2>
+              <h3>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</h3>
+            </div>
+          </div>
+        </div>
+       </section>
+       <section className='message'>
+        <div className="container">
+          <div className="rows">
+            <div className="rowsleft">
+              <div className="rowline">
+                <i class="fa-solid fa-paper-plane"></i>
+              <div className="rowsleftteo">
+                <h1>Have any project idea?</h1>
+                <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+              </div>
+              </div>
+            </div>
+            <div className="rowsright">
+              <button>Contact Now</button>
+            </div>
+          </div>
+        </div>
+       </section>
+     </main>
+     <footer>
+      <div className="container">
+        <div className="fotertop">
+          <div className="footerleftone">
+            <img src="/imgs/logo.svg" alt="" />
+            <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+            <div className="fotericons">
+              <i class="fa-brands fa-linkedin"></i>
+              <i class="fa-brands fa-facebook"></i>
+              <i class="fa-brands fa-telegram"></i>
+              <i class="fa-brands fa-youtube"></i>
+            </div>
+          </div>
+          <div className="footersecon">
+            <h1>Quick link</h1>
+            <h2>Home</h2>
+            <h2>Service</h2>
+            <h2>Projects</h2>
+            <h2>About</h2>
+            <h2>Client</h2>
+            <h2>Contact</h2>
+          </div>
+          <div className="footerthird">
+            <h1>Important</h1>
+            <h2>Career</h2>
+            <h2>Terms & Conditions</h2>
+            <h2>Privacy Policy</h2>
+            <h2>Cookies Policy</h2>
+            <h2>Social Work</h2>
+          </div>
+          <div className="footerfour">
+            <h1>Contacts</h1>
+           <h2><i class="fa-solid fa-phone"></i> +223 456 789</h2>
+           <h2> <i class="fa-regular fa-paper-plane"></i> example@gmail.com</h2>
+           <h2> <i class="fa-solid fa-location-dot"></i> 6391 Elgin St. Celina, Delaware</h2>
+          </div>
+        </div>
+        <div className="footerbotom">
+          <h2>Copyright 2022 | All Rights Reserved</h2>
+        </div>
+      </div>
+     </footer>
     </>
   )
 }
